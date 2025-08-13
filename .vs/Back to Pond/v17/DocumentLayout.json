@@ -1,0 +1,123 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Project\\Back to Pond\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D876661C-6B91-1477-D879-64D9155BDD53}|Assembly-CSharp.csproj|d:\\project\\back to pond\\assets\\script\\cursormanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D876661C-6B91-1477-D879-64D9155BDD53}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\cursormanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D876661C-6B91-1477-D879-64D9155BDD53}|Assembly-CSharp.csproj|D:\\Project\\Back to Pond\\assets\\script\\levelmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D876661C-6B91-1477-D879-64D9155BDD53}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\levelmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D876661C-6B91-1477-D879-64D9155BDD53}|Assembly-CSharp.csproj|D:\\Project\\Back to Pond\\assets\\script\\buttonmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D876661C-6B91-1477-D879-64D9155BDD53}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\buttonmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D876661C-6B91-1477-D879-64D9155BDD53}|Assembly-CSharp.csproj|d:\\project\\back to pond\\assets\\script\\swipeinputhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D876661C-6B91-1477-D879-64D9155BDD53}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\swipeinputhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D876661C-6B91-1477-D879-64D9155BDD53}|Assembly-CSharp.csproj|D:\\Project\\Back to Pond\\assets\\script\\frogbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D876661C-6B91-1477-D879-64D9155BDD53}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\frogbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D876661C-6B91-1477-D879-64D9155BDD53}|Assembly-CSharp.csproj|d:\\project\\back to pond\\assets\\script\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D876661C-6B91-1477-D879-64D9155BDD53}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LevelManager.cs",
+              "DocumentMoniker": "D:\\Project\\Back to Pond\\Assets\\Script\\LevelManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\LevelManager.cs",
+              "ToolTip": "D:\\Project\\Back to Pond\\Assets\\Script\\LevelManager.cs",
+              "RelativeToolTip": "Assets\\Script\\LevelManager.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAuwEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T07:38:22.639Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CursorManager.cs",
+              "DocumentMoniker": "D:\\Project\\Back to Pond\\Assets\\Script\\CursorManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\CursorManager.cs",
+              "ToolTip": "D:\\Project\\Back to Pond\\Assets\\Script\\CursorManager.cs",
+              "RelativeToolTip": "Assets\\Script\\CursorManager.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAmwDIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T09:16:46.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SwipeInputHandler.cs",
+              "DocumentMoniker": "D:\\Project\\Back to Pond\\Assets\\Script\\SwipeInputHandler.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\SwipeInputHandler.cs",
+              "ToolTip": "D:\\Project\\Back to Pond\\Assets\\Script\\SwipeInputHandler.cs",
+              "RelativeToolTip": "Assets\\Script\\SwipeInputHandler.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T09:09:48.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ButtonManager.cs",
+              "DocumentMoniker": "D:\\Project\\Back to Pond\\Assets\\Script\\ButtonManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\ButtonManager.cs",
+              "ToolTip": "D:\\Project\\Back to Pond\\Assets\\Script\\ButtonManager.cs",
+              "RelativeToolTip": "Assets\\Script\\ButtonManager.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T06:36:03.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "D:\\Project\\Back to Pond\\Assets\\Script\\GameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\GameManager.cs",
+              "ToolTip": "D:\\Project\\Back to Pond\\Assets\\Script\\GameManager.cs",
+              "RelativeToolTip": "Assets\\Script\\GameManager.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T04:32:59.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrogBehavior.cs",
+              "DocumentMoniker": "D:\\Project\\Back to Pond\\Assets\\Script\\FrogBehavior.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\FrogBehavior.cs",
+              "ToolTip": "D:\\Project\\Back to Pond\\Assets\\Script\\FrogBehavior.cs",
+              "RelativeToolTip": "Assets\\Script\\FrogBehavior.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAIwCEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T03:11:07.733Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
